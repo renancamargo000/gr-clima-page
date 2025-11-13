@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Cossette+Titre:wght@400;700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wdth@0,75..100;1,75..100&display=swap');
+
+
+*{margin: 0;}
+
+
+/* header */
+
+header{
+    background-color: #B4B4B4;
+    padding: 20px;
+    background-image: linear-gradient(to right, #000000, rgba(0, 0, 0, 0.147));
+    
+    
+
+}
+
+header>nav{
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+   
+    height: 40px;
+    width: 70%;
+
+
+}
+
+header>nav>a{
+    color: white;
+    text-decoration: none;
+    border: solid 5px #ffffff00;
+    border-radius: 10px;
+   background-color: #221e1e18;
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+header>nav>input{
+    border-radius: 15px;
+    padding: 8px;
+    text-align: center;
+
+    
+}
+
+/* header */
+
+/* abaixo do header */
+.sub-header{
+    background-color: gray;
+    background-image: url('https://sebrae.com.br/Sebrae/Portal%20Sebrae/Ideias%20de%20Negocio/Importer/Images/339_background.webp');
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: soft-light;
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+   
+    
+
+
+}
+
+.sub-header>article{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #00000054;
+    width: 400px;
+    height: 30vh;
+    padding: 30px;
+    line-height: 40px;
+    border-radius: 20px;
+    margin-top: 100px;
+    margin-right: 15px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to right, #212121, #4b4b4b12);
+
+}
+
+.sub-header>article:hover{
+    transform: scaleX(1.1) scaleY(1.1) translateX(-100px); 
+    transition-duration: 2s;
+
+}
+
+.sub-header>article>#button1{
+    padding: 10px;
+    border-radius: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #ddd9d9;
+}
+.sub-header>article>#button1:hover{
+    background-color: #cebfbfb2;
+    cursor: pointer;
+    transform: scaleY(1.0);
+    transition-duration: 1s;
+ 
+
+}
+
+
+/* abaixo do header */
+
+
+/* corpo - main  */
+main{
+    display: flex;
+    padding: 30px;
+    justify-content: center;
+    background-color: rgb(254, 253, 253);
+    padding: 20px;
+    background-image: linear-gradient(to right, #21212183, #4b4b4b00);
+    
+    
+}
+/* div geral após o main */
+.headline-container{
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+/* fim div geral */
+
+/* as 3 divs */
+
+.foto-headline1>img, .foto-headline2>img, .foto-headline3>img{
+
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+}
+
+
+.foto-headline1, .foto-headline2, .foto-headline3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    background-color: linear-gradient(to right, #21212183, #4b4b4b00);
+    flex-basis: 400px;
+    gap: 15px;
+    box-shadow: -1px 1px 6px 0px rgb(174, 161, 161);
+    padding: 20px;
+}
+
+.foto-headline1>h1, .foto-headline2>h1, .foto-headline3 > h1{
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.foto-headline1>button, .foto-headline2>button, .foto-headline3>button{
+    padding: 10px;
+    border-radius: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #ddd9d9;
+}
+.foto-headline1>button:hover, .foto-headline2>button:hover, .foto-headline3>button:hover{
+    background-color: #cebfbfee;
+    cursor: pointer;
+    transform: scaleY(1.1);
+    transition-duration: 1s;
+}
+
+/* as 3 divs */
+
+
+
+/* seção - quem somos nos */
+
+
+.main2>.section-quem-somos{
+    background-image: linear-gradient(to right black white);
+    height: 50vh;
+    display: flex;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 5px;
+    
+}
+
+
+.container-geral{
+    background-color: #ffffff;
+    height: 40vh;
+    width: 40vw;
+    padding: 20px;
+    border-radius: 30px 0 0 30px;
+
+}
+
+.container-geral>#titulo{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.container-geral>#sub-titulo{
+    color: rgb(10, 10, 10);
+    font-size: 30px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.container-geral>#texto{
+    color: rgb(0, 0, 0);
+    margin: 0;
+    margin-top: 40px;
+    font-size: 20px;
+    line-height: 2em;
+}
+
+.container-geral>.botao-solicitar-orcamento{
+    margin-top: 100px;
+    text-align: center;
+}
+
+.container-geral>.botao-solicitar-orcamento>a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    border: solid 2px black;
+    padding:10px;
+    background-color: #0040ff;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 20px;
+    
+
+}
+
+.container-geral>.botao-solicitar-orcamento>a:hover{
+    background-color: blue;
+}
+
+
+.container-geral2{
+    background-color: #00000088;
+    height: 40vh;
+    width: 30vw;
+    padding: 20px;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLrcT3L4-F9PQKk6A30xxrU9UtNbzhdNxzJw&s');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 0px 30px 30px 0px;
+
+}
